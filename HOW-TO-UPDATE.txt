@@ -1,0 +1,10 @@
+JewelPro 2.12.3 - how to update (your data is safe)
+
+1. Close the black JewelPro window.
+2. Right-click this zip > Extract All > type C:\ > Extract. Choose "Replace the files in the destination".
+   (If JewelPro is in another folder, extract anywhere and copy everything inside the "jewelpro" folder
+   into your JewelPro folder, replacing files.) Do NOT delete the "data" folder.
+3. Double-click start.bat. The black window must say: JewelPro 2.12.3 is running
+4. In the browser press Ctrl+F5.
+5. Weights now show in grams and tola together, and barcode tags print both.
+   Settings > Barcode tags > "Fill in for tail tags" sets the tail tag layout.
